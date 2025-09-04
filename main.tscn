@@ -1,0 +1,53 @@
+[gd_scene load_steps=9 format=3 uid="uid://bchto3xlj5bfv"]
+
+[ext_resource type="Script" uid="uid://c13hba3ldr1dt" path="res://Main.cs" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://b73bnoq2ocxos" path="res://mapa.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://bhx6syxe6lkr7" path="res://player.tscn" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://qavj5f1l3vd8" path="res://Enemy.tscn" id="4_1bvp3"]
+[ext_resource type="Script" uid="uid://bpjmclbfxh8b0" path="res://EnemySpawner.cs" id="5_lquwl"]
+
+[sub_resource type="Theme" id="Theme_1bvp3"]
+/colors/font_color = Color(1, 1, 1, 1)
+/colors/font_outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lquwl"]
+bg_color = Color(0.168627, 0.027451, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7mycd"]
+bg_color = Color(0.286275, 0.733333, 0, 1)
+
+[node name="Main" type="Node"]
+script = ExtResource("1_h2yge")
+
+[node name="World" parent="." instance=ExtResource("1_ig7tw")]
+
+[node name="PlayerStartPosition" type="Marker2D" parent="."]
+position = Vector2(384, 591)
+
+[node name="SkeletonStartPosition" type="Marker2D" parent="."]
+position = Vector2(829, 132)
+
+[node name="Player" parent="." instance=ExtResource("2_0xm2m")]
+scale = Vector2(0.5, 0.5)
+
+[node name="Inimigo" parent="." instance=ExtResource("4_1bvp3")]
+scale = Vector2(0.8, 0.8)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="healthBar" type="ProgressBar" parent="CanvasLayer"]
+anchors_preset = -1
+anchor_left = 0.896
+anchor_right = 1.0
+anchor_bottom = 0.019
+offset_left = -116.192
+offset_bottom = 14.688
+grow_horizontal = 0
+theme = SubResource("Theme_1bvp3")
+theme_override_styles/background = SubResource("StyleBoxFlat_lquwl")
+theme_override_styles/fill = SubResource("StyleBoxFlat_7mycd")
+value = 100.0
+
+[node name="EnemySpawner" type="Node2D" parent="."]
+script = ExtResource("5_lquwl")
+EnemyScene = ExtResource("4_1bvp3")

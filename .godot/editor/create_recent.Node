@@ -1,0 +1,11 @@
+Node2D
+ProgressBar
+TextureProgressBar
+CanvasLayer
+CharacterBody2D
+TileMapLayer
+TileMap
+Node
+CollisionShape2D
+AnimatedSprite2D
+RigidBody2D

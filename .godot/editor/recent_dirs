@@ -1,0 +1,19 @@
+res://
+res://Entities/Mobs/Skeleton Crew/Skeleton - Mage/Run
+res://Entities/Mobs/Skeleton Crew/Skeleton - Mage/Idle
+res://Environment/Tilesets
+res://Entities/Mobs/Orc Crew/Orc/Run
+res://Entities/Mobs/Orc Crew/Orc/Idle
+res://Entities/Mobs/Orc Crew/Orc/Death
+res://Entities/Mobs/Skeleton Crew/Skeleton - Warrior/Run
+res://Entities/Mobs/Skeleton Crew/Skeleton - Warrior/Idle
+res://Entities/Mobs/Skeleton Crew/Skeleton - Warrior/Death
+res://Entities/Mobs/Skeleton Crew/Skeleton - Rogue/Run
+res://Entities/Mobs/Skeleton Crew/Skeleton - Rogue/Idle
+res://Entities/Mobs/Skeleton Crew/Skeleton - Rogue/Death
+res://Entities/Mobs/Skeleton Crew/Skeleton - Mage/Death
+res://Entities/Mobs/Skeleton Crew/Skeleton - Base/Death
+res://Entities/Mobs/Skeleton Crew/Skeleton - Base/Run
+res://Entities/Mobs/Skeleton Crew/Skeleton - Base/Idle
+res://Entities/Characters/Body_A/Animations/Pierce_Base
+res://Entities/Characters/Body_A/Animations/Slice_Base
